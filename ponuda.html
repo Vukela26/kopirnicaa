@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="sr-Latn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kalkulator cena i ponuda | Centar Ruma</title>
+  <meta name="description" content="Izračunajte okvirnu cenu štampe, koričenja, ključeva, pečata i graviranja ili zatražite ponudu radnje Centar u Rumi.">
+  <meta name="theme-color" content="#17130f">
+  <link rel="icon" href="img/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Space+Grotesk:wght@500;600;700&display=swap&subset=latin-ext" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=5">
+</head>
+<body>
+  <a class="skip" href="#sadrzaj">Preskoči na sadržaj</a>
+
+  <!-- ===== Header ===== -->
+  <header class="nav is-solid is-scrolled" id="vrh">
+    <div class="nav__inner wrap">
+      <a href="index.html#vrh" class="nav__brand" aria-label="Centar Ruma, početna stranica">
+        <img src="img/logo.png" alt="Centar Ruma" width="96" height="47">
+      </a>
+      <nav aria-label="Glavna navigacija">
+        <ul class="nav__links">
+          <li><a href="index.html#usluge">Usluge</a></li>
+          <li><a href="index.html#o-radnji">O radnji</a></li>
+          <li><a href="index.html#cenovnik">Cenovnik</a></li>
+          <li><a href="ponuda.html" aria-current="page">Kalkulator i ponuda</a></li>
+          <li><a href="index.html#lokacija">Radno vreme</a></li>
+        </ul>
+      </nav>
+      <div class="nav__right">
+        <span class="status" data-status aria-live="polite"><i></i><span>Radno vreme</span></span>
+        <a class="btn btn--red btn--sm" href="tel:+38122471845">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+          <span>Pozovite</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="sadrzaj">
+    <section class="page-hero">
+      <div class="wrap">
+        <a class="back" href="index.html">← Početna</a>
+        <h1 data-split>Kalkulator cena i ponuda</h1>
+        <p data-fade>Izračunajte okvirnu cenu ili nam pošaljite upit. Za tačnu cenu pozovite <a href="tel:+38122471845">022 471 845</a>.</p>
+        <nav class="page-hero__jump" aria-label="Na ovoj stranici" data-fade>
+          <a href="#kalkulator">Kalkulator</a>
+          <a href="#ponuda">Zatražite ponudu</a>
+          <a href="index.html#cenovnik">Ceo cenovnik</a>
+        </nav>
+      </div>
+    </section>
+
+    <!-- ===== Kalkulator ===== -->
+    <section class="section calc" id="kalkulator" aria-labelledby="calc-h">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <p class="eyebrow eyebrow--num">Kalkulator</p>
+            <h2 id="calc-h" data-split>Izračunajte koliko košta</h2>
+          </div>
+          <p class="sec-head__aside" data-fade>Složite sve što vam treba, npr. štampu 300 strana i koričenje, i odmah vidite okvirnu cenu.</p>
+        </div>
+
+        <div class="calc__grid">
+          <div class="calc__panel" data-fade>
+            <div class="calc__presets">
+              <span class="calc__label">Brzi izbor</span>
+              <div class="chips" data-presets></div>
+            </div>
+
+            <fieldset class="calc__step">
+              <legend class="calc__label">1. Usluga</legend>
+              <div class="seg seg--wrap" data-calc-cats></div>
+            </fieldset>
+
+            <div class="calc__step" data-calc-form aria-live="polite"></div>
+
+            <div class="calc__add">
+              <div class="calc__line">
+                <span>Stavka</span>
+                <strong data-line-price>0 din</strong>
+              </div>
+              <button class="btn btn--red" type="button" data-add>
+                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+                Dodaj u obračun
+              </button>
+            </div>
+          </div>
+
+          <aside class="receipt" aria-labelledby="receipt-h">
+            <div class="receipt__paper">
+              <div class="receipt__head">
+                <img src="img/logo.png" alt="" width="64" height="31">
+                <div>
+                  <h3 id="receipt-h">Vaš obračun</h3>
+                  <p>Okvirna cena, nije račun</p>
+                </div>
+              </div>
+              <ul class="receipt__items" data-receipt>
+                <li class="receipt__empty">Još niste dodali nijednu stavku. Izaberite uslugu levo ili kliknite na brzi izbor.</li>
+              </ul>
+              <div class="receipt__total">
+                <span>Ukupno okvirno</span>
+                <strong><span data-total-od></span><span data-total>0</span> din</strong>
+              </div>
+              <div class="receipt__actions">
+                <a class="btn btn--red" href="tel:+38122471845">Pozovite da potvrdimo</a>
+                <button class="btn btn--ghost" type="button" data-receipt-to-form>Pošalji kao upit</button>
+                <button class="btn btn--ghost" type="button" data-copy-receipt>Kopiraj obračun</button>
+                <button class="receipt__clear" type="button" data-clear hidden>Obriši sve</button>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Zatražite ponudu ===== -->
+    <section class="section quote" id="ponuda" aria-labelledby="ponuda-h">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <p class="eyebrow eyebrow--num">Zatražite ponudu</p>
+            <h2 id="ponuda-h" data-split>Pišite nam, javljamo cenu</h2>
+          </div>
+          <p class="sec-head__aside" data-fade>Za brzo pitanje pošaljite poruku. Firmama koje trebaju pečate, table ili graviranje šaljemo ponudu.</p>
+        </div>
+
+        <div class="quote__grid">
+          <!-- Chat -->
+          <div class="chat" data-fade>
+            <span class="tag">Najbrže</span>
+            <h3>Pošaljite sliku ključa ili pečata</h3>
+            <p>Uslikajte ključ sa obe strane ili pošaljite skicu pečata, pa vam javimo da li ga radimo i koliko košta.</p>
+            <div class="chat__btns">
+              <a class="chat__btn chat__btn--viber" href="viber://chat?number=%2B38163534149" data-chat="viber">
+                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2C6.5 2 3 4.6 3 10.2c0 3 .9 5 2.6 6.3V21l3.3-2.3c1 .2 2 .3 3.1.3 5.5 0 9-2.6 9-8.8S17.5 2 12 2z"/><path d="M9 7.5c.4 2.6 2.5 5.1 5.5 6 .6.2 1.2-.2 1.4-.7l.2-.6-1.8-1-.9.8c-1-.5-1.9-1.4-2.4-2.4l.8-.9-1-1.8-.6.2c-.6.2-1 .8-.9 1.4"/></svg>
+                <span><b>Viber</b><small>063 534 149</small></span>
+              </a>
+              <a class="chat__btn chat__btn--wa" href="https://wa.me/38163534149?text=Zdravo%2C%20imam%20pitanje%20za%20radnju%20Centar%3A%20" target="_blank" rel="noopener">
+                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 21l1.6-4.7A9 9 0 1 1 8 20z"/><path d="M8.5 8.5c.3 2.9 2.5 5.4 5.6 6.4.6.2 1.2-.1 1.5-.7l.3-.7-2-1.1-.9.9c-1.1-.5-2-1.5-2.6-2.6l.9-.9-1.1-2-.7.3c-.6.3-.9.8-.9 1.4"/></svg>
+                <span><b>WhatsApp</b><small>063 534 149</small></span>
+              </a>
+            </div>
+            <p class="chat__note">Na računaru Viber otvara aplikaciju ako je instalirana. Ako nije, pozovite <a href="tel:+38163534149">063 534 149</a>.</p>
+          </div>
+
+          <!-- Form -->
+          <form class="qform" data-quote-form novalidate data-fade>
+            <h3>Ponuda za firme</h3>
+            <p class="qform__sub">Pečati, natpisne table, pločice i graviranje. Odgovaramo u toku radnog dana.</p>
+
+            <div class="qform__row">
+              <div class="qfield">
+                <label for="q-ime">Ime i prezime ili firma <span aria-hidden="true">*</span></label>
+                <input id="q-ime" name="ime" type="text" autocomplete="name" required aria-describedby="q-ime-err">
+                <p class="qfield__err" id="q-ime-err" hidden>Upišite ime ili naziv firme.</p>
+              </div>
+              <div class="qfield">
+                <label for="q-tel">Telefon <span aria-hidden="true">*</span></label>
+                <input id="q-tel" name="telefon" type="tel" inputmode="tel" autocomplete="tel" placeholder="06x xxx xxxx" required aria-describedby="q-tel-err">
+                <p class="qfield__err" id="q-tel-err" hidden>Upišite broj telefona da bismo vas pozvali.</p>
+              </div>
+            </div>
+
+            <fieldset class="qfield">
+              <legend>Šta vam treba</legend>
+              <div class="qchips">
+                <label><input type="checkbox" name="usluga" value="Pečati"><span>Pečati</span></label>
+                <label><input type="checkbox" name="usluga" value="Natpisne table"><span>Natpisne table</span></label>
+                <label><input type="checkbox" name="usluga" value="Pločice"><span>Pločice</span></label>
+                <label><input type="checkbox" name="usluga" value="Graviranje"><span>Graviranje</span></label>
+                <label><input type="checkbox" name="usluga" value="Drugo"><span>Drugo</span></label>
+              </div>
+            </fieldset>
+
+            <div class="qfield">
+              <label for="q-poruka">Kratka poruka</label>
+              <textarea id="q-poruka" name="poruka" rows="4" maxlength="1500" placeholder="Npr. 2 okrugla pečata Ø40 za firmu, tekst šaljem mejlom."></textarea>
+            </div>
+
+            <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="qform__hp" aria-hidden="true">
+
+            <div class="qform__foot">
+              <button class="btn btn--red" type="submit" data-quote-submit>Pošaljite upit</button>
+              <p class="qform__privacy">Podatke koristimo samo da vam odgovorimo na upit.</p>
+            </div>
+            <p class="qform__status" role="alert" data-quote-status hidden></p>
+          </form>
+
+          <div class="qthanks" data-quote-thanks hidden tabindex="-1">
+            <div class="qthanks__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></div>
+            <h3>Hvala, javićemo vam se</h3>
+            <p data-quote-thanks-text>Upit je poslat. Javljamo se u toku radnog dana.</p>
+            <button class="btn btn--ghost" type="button" data-quote-again>Pošaljite novi upit</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot__grid">
+      <div>
+        <img src="img/logo.png" alt="Centar Ruma" width="110" height="53" class="foot__logo">
+        <p>Ključevi · Pečati · Graviranje · Fotokopiranje</p>
+      </div>
+      <address>
+        Jugoslovenske Narodne Armije 152, Ruma<br>
+        <a href="tel:+38122471845">022 471 845</a> · <a href="tel:+38163534149">063 534 149</a><br>
+        <a href="mailto:ztrcentar@hotmail.com">ztrcentar@hotmail.com</a>
+      </address>
+      <div class="foot__social">
+        <a href="https://www.facebook.com/p/Centar-Zanatska-Radnja-100065287201045/" target="_blank" rel="noopener">Facebook ↗</a>
+        <span>© <span data-year>2026</span> Centar, Ruma</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile action bar -->
+  <div class="mbar" aria-label="Brze akcije">
+    <a href="tel:+38122471845" class="mbar__call">Pozovi</a>
+    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Jugoslovenske%20Narodne%20Armije%20152%2C%20Ruma" target="_blank" rel="noopener">Navigacija</a>
+  </div>
+
+  <div class="toast" role="status" aria-live="polite"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.11/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+  <script src="js/cene.js?v=5"></script>
+  <script src="js/kalkulator.js?v=5"></script>
+  <script src="js/ponuda.js?v=5"></script>
+  <script src="js/main.js?v=5"></script>
+</body>
+</html>
